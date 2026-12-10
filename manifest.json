@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "CS50 Transcript Formatter (Hardened)",
+  "version": "2.0",
+  "description": "Zero-permission, Shadow-DOM isolated formatter for CS50 HTTPS lecture transcripts.",
+  "permissions": [],
+  "host_permissions": [],
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; style-src 'self'; script-src 'self';"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://cdn.cs50.net/*/*/lectures/*/lang/*/*.txt"],
+      "js": ["content.js"],
+      "run_at": "document_end",
+      "all_frames": false
+    }
+  ]
+}
