@@ -1,7 +1,7 @@
 ```markdown
 # CS50 Transcript Formatter (Hardened)
 
-A lightweight, Manifest V3 browser extension that formats raw `.txt` lecture transcripts on `cdn.cs50.net` into a readable, searchable layout with light/dark themes and a raw-text toggle.
+A lightweight, Manifest V3 browser extension that formats raw `.txt` lecture transcripts into a readable, searchable layout with light/dark themes and a raw-text toggle.
 
 ## Features
 
